@@ -138,6 +138,33 @@ function showHideElement(name) {
     }
     else {
         box.style.display = "grid";
+
+        box.style.zIndex += 1
     }
 }
+
+
+document.querySelectorAll(".page").forEach(page => {
+    page.addEventListener("pointerdown", (event) => {
+        document.querySelectorAll(".page").forEach(p => {
+            p.style.zIndex = 0;
+        });
+
+        page.style.zIndex += 1;
+
+    });
+});
+
+
+document.querySelectorAll(".project").forEach(page => {
+    page.addEventListener("pointerdown", (event) => {
+        document.querySelectorAll(".page").forEach(p => {
+            p.style.zIndex = 0;
+        });
+
+        page.style.zIndex += 1;
+
+    });
+});
+
 

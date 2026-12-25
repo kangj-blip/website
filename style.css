@@ -120,6 +120,10 @@ a {
     color: rgba(250, 95, 247, 1);
 }
 
+h1 {
+    z-index: 1;
+}
+
 .page {
     width: 50%;
     position: absolute;
