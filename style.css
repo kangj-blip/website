@@ -1,0 +1,278 @@
+#desktop {
+    position: relative;
+    width: 100%;
+    height: calc(100vh - 50px);
+    overflow: hidden;
+}
+
+#title {
+    color: white;
+    position: absolute;
+    top: 10px;
+    right: 30px;
+    padding: 10px;
+    font-size: 20px;
+}
+
+body { 
+    font-family: Courier, monospace;
+    text-align: center;
+
+    /* From https://projects.verou.me/css3patterns/#starry-night */
+    background-color:black;
+    background-image:
+    radial-gradient(white, rgba(255,255,255,.2) 2px, transparent 40px),
+    radial-gradient(white, rgba(255,255,255,.15) 1px, transparent 30px),
+    radial-gradient(white, rgba(255,255,255,.1) 2px, transparent 40px),
+    radial-gradient(rgba(255,255,255,.4), rgba(255,255,255,.1) 2px, transparent 30px);
+    background-size: 550px 550px, 350px 350px, 250px 250px, 150px 150px; 
+    background-position: 0 0, 40px 60px, 130px 270px, 70px 100px;
+
+
+}
+
+
+#taskbar {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 50px;
+    background-color: rgba(98, 7, 199, 0.5);
+    outline: 1px solid black;
+}
+
+.socials {
+    padding-top: 2px;
+    position: absolute;
+    bottom: 0;
+    left: 10px;
+}
+
+#socialLogos {
+    height: 40px;
+    padding-left: 6px;
+}
+
+#socialLogos:hover {
+    opacity: 0.5;
+}
+
+#clock {
+    position: absolute;
+    padding: 8px;
+    margin-right: 5px;
+    right: 0;
+    color: white;
+}
+
+.project {
+    position: absolute;
+    max-height: 80px;
+    max-width: 75px;
+    user-select: none;
+    touch-action: none;
+    padding: 5px;
+
+}
+
+.project:nth-child(1) {
+    left: 30px;
+    top: 100px;
+}
+
+.project:nth-child(2) {
+    left: 30px;
+    top: 230px;
+}
+
+.project:nth-child(3) {
+    right: 30px;
+    top: 360px;
+}
+
+.project:nth-child(4) {
+    right: 30px;
+    top: 520px;
+}
+
+.project.selected {
+    padding-bottom: 40px;
+    background: rgba(128, 128, 128, 0.5);
+    outline: 2px dotted white;
+    border-radius: 5px;
+}
+
+.projectIcon img {
+    width: 80px;
+    display: flex;
+    align-items: center;
+}
+
+p {
+    color: white;
+    cursor: default;
+    font-size: 15px;
+    line-height: 22px;
+}
+
+a {
+    color: rgba(250, 95, 247, 1);
+}
+
+.page {
+    width: 50%;
+    position: absolute;
+    left: 20%;
+    top: 20%;
+    display: grid;
+    overflow: hidden;
+}
+
+.pageTitle {
+    position: absolute;
+    top: 5%;
+    left: 5%;
+    font-size: 100%;
+    text-align: center; 
+}
+
+.page:nth-child(1) {
+    width: 50%;
+    position: absolute;
+    left: 15%;
+    top: 3%;
+    display: grid;
+    overflow: hidden;
+
+}
+
+.page:nth-child(2) {
+    width: 50%;
+    position: absolute;
+    left: 25%;
+    top: 8%;
+    display: grid;
+    overflow: hidden;
+}
+
+.page:nth-child(3) {
+    width: 50%;
+    position: absolute;
+    left: 35%;
+    top: 13%;
+    display: grid;
+    overflow: hidden;
+}
+
+.page:nth-child(4) {
+    width: 50%;
+    position: absolute;
+    left: 28%;
+    top: 18%;
+    display: grid;
+    overflow: hidden;
+
+}
+
+.page:nth-child(5) {
+    width: 50%;
+    position: absolute;
+    left: 18%;
+    top: 23%;
+    display: grid;
+    overflow: hidden;
+}
+
+.page:nth-child(6) {
+    width: 50%;
+    position: absolute;
+    left: 8%;
+    top: 28%;
+    display: grid;
+    overflow: hidden;
+}
+
+.page > * {
+    grid-area: 1 / 1;
+}
+
+.pageContent {
+    position: absolute;
+    z-index: 1;
+    text-align: left;
+    left: 5%;
+    top: 15%;
+    height: 70%;
+    width: 90%;
+    overflow-x: hidden;
+    overflow-y: auto
+}
+
+
+.folderContent {
+    position: absolute;
+    z-index: 1;
+    left: 5%;
+    top: 15%;
+    height: 80px;
+    width: 75px;
+    user-select: none;
+    touch-action: none;
+    padding: 5px;
+
+}
+
+.folderContent:nth-child(1) {
+    left: 20px;
+    top: 100px;
+}
+
+.folderContent:nth-child(2) {
+    left: 130px;
+    top: 100px;
+}
+
+.folderContent:nth-child(3) {
+    left: 240px;
+    top: 100px;
+}
+
+.folderContent:nth-child(4) {
+    left: 350px;
+    top: 100px;
+}
+
+.folderContent.selected {
+    padding-bottom: 40px;
+    background: rgba(128, 128, 128, 0.5);
+    outline: 2px dotted white;
+    border-radius: 5px;
+}
+
+.littleScrolly {
+    text-align: left;
+    max-height: 400px;
+    max-width: 500px;
+    overflow-x: hidden;
+    overflow-y: auto
+
+}
+
+.exit {
+    position: absolute;
+    width: 5%;
+    top: 3%;
+    left: 93%;
+    justify-self: end;
+    align-self: start;
+    cursor: pointer;
+}
+
+.exit img {
+    width: 100%;
+}
+
+.pageBG img {
+    width: 100%;
+}

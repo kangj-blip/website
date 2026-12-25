@@ -1,96 +1,185 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <script defer src="/_vercel/insights/script.js"></script>
-    <link
-      rel="stylesheet"
-      href="https://cdn.jsdelivr.net/npm/@exampledev/new.css@1.1.2/new.min.css"
-    />
-    <title>Vercel HTML Starter</title>
-    <meta
-      name="description"
-      content="High-performance HTML based website template."
-    />
-  </head>
-  <body>
-    <h1>Vercel HTML Starter</h1>
-    <p>
-      This template is a simple, but powerful single
-      <code>index.html</code> file deployed to
-      <a href="https://vercel.com">Vercel</a>. When your site is deployed, all
-      static assets (like HTML, JavaScript, CSS, images, and more) are deployed
-      globally to every
-      <a href="https://vercel.com/docs/concepts/edge-network/overview"
-        >Vercel Edge Network</a
-      >
-      region.
-    </p>
-    <h2>Simple, privacy-friendly analytics</h2>
-    <p>
-      Want to understand your visitor traffic? Vercel Analytics gives you
-      first-party, privacy-friendly traffic analytics for your HTML site. This
-      template is already configured using the following script:
-    </p>
-    <pre><code>&lt;script defer src="/_vercel/insights/script.js"&gt;&lt;/script&gt;</code></pre>
-    <p>
-      Learn more about
-      <a href="https://vercel.com/analytics">Vercel Analytics</a>.
-    </p>
-    <h2>Integrated with git</h2>
-    <p>
-      Deploying updates to your site is as simple as
-      <code>git push</code> thanks to Vercel's advanced
-      <a href="https://vercel.com/docs/concepts/git">Git Integration</a>.
-      Support for GitHub, GitLab, Bitbucket is zero-configuration, and with the
-      flexible Vercel CLI and API, you can integrate with any tool possible.
-    </p>
-    <p>
-      Learn more about
-      <a href="https://vercel.com/docs/concepts/git">Git Integration</a>.
-    </p>
-    <h2>Fast <code>gzip</code> compression</h2>
-    <p>
-      To help ensure the smallest possible file sizes for your static assets,
-      the Vercel Edge Network compresses files by default using
-      <code>gzip</code>. You can also optionally use
-      <code>brotli</code> compressesion if you prefer.
-    </p>
-    <p>
-      Learn more about
-      <a href="https://vercel.com/docs/concepts/edge-network/compression"
-        >compression</a
-      >.
-    </p>
-    <h2>Advanced routing configuration</h2>
-    <p>
-      Vercel gives you a variety of ways to configure the routing of your
-      website. For example, adding redirects, rewrites, or headers to your page.
-      While you can use <code>vercel.json</code> to define these through JSON,
-      you can also express your routing configuration as code using
-      <a href="https://vercel.com/docs/concepts/functions/edge-middleware"
-        >Vercel Edge Middleware</a
-      >.
-    </p>
-    <p>
-      Middleware runs before the
-      <a href="https://vercel.com/docs/concepts/edge-network/caching"
-        >Vercel Edge Network Cache</a
-      >, so you can configure routing exactly as your application needs. For
-      example, this template uses <code>middleware.js</code> defined in the root
-      of the repository to add additional security headers to the site:
-    </p>
-    <pre><code>referrer-policy: origin-when-cross-origin
-strict-transport-security: max-age=31536000; includeSubDomains; preload
-x-content-type-options: nosniff
-x-dns-prefetch-control: on
-x-frame-options: DENY</code></pre>
-    <p>
-      Learn more about
-      <a href="https://vercel.com/docs/concepts/functions/edge-middleware"
-        >Vercel Edge Middleware</a
-      >.
-    </p>
-  </body>
+
+    <head>
+        <meta charset="UTF-8">
+        <title>J Kang</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+        
+
+
+        <h1 id="title">j kang<br>kj.kangj1@gmail.com<br>last updated: 12/25/26</h1>
+
+        <div id="taskbar">
+            <div id="user">
+
+            </div>
+
+            <div class="socials">
+                <a href="https://github.com/kangj-blip"><img id="socialLogos" src="assets/githubLogo.webp" alt="GitHub"></a>
+                <a href="https://www.youtube.com/@imp-n8r"><img id="socialLogos" src="assets/youtubeLogo.webp" alt="Youtube"></a>
+            </div>
+
+            <div id="clock" class="clock"></div>
+        </div>
+
+
+
+
+
+        <!-- desktop -->
+        <div id="desktop">
+
+            <div class="project" ondblclick="showHideElement('about-me-page')">
+                <div class="projectIcon"><img src="assets/aboutMeIcon.webp"></div>
+                <p>about me</p>
+            </div>
+
+            <div class="project" ondblclick="window.location.href='https://github.com/kangj-blip/Hydrogen-Atom-Orbital-Simulation'">
+                <div class="projectIcon"><img src="assets/atomIcon.webp"></div>
+                <p>atom sim</p>
+            </div>
+
+            <div class="project" ondblclick="showHideElement('more-about-me-folder')">
+                <div class="projectIcon"><img src="assets/folderIcon.webp"></div>
+                <p>more about me</p>
+            </div>
+
+            <div class="project" ondblclick="showHideElement('trash-folder')">
+                <div class="projectIcon"><img src="assets/trashIcon.webp"></div>
+                <p>trash (nothing here!!)</p>
+            </div>
+
+        </div>
+
+
+
+
+        <div class="pages">
+
+            <!-- pages on desktop -->
+            <div class="page" id="about-me-page" style="display: grid;">
+                <div class="pageBG"><img src="assets/pageBG.webp"></div>
+                <div class="pageTitle">about me</div>
+                <div class="exit" onclick="showHideElement('about-me-page')"><img src="assets/exitIcon.webp"></div>
+
+                <div class="pageContent">
+                    <p>Hi, I'm J. I'm currently an undergrad at the University of Toronto studying Mathematics and Its Applications (physical sciences) Specialist, with an Astrophysics major.<br><br>I'm a debater, hobbyist game dev and artist, and programmer.<br><br>I am currently interested in coding fun little physics programs, websites, and studying and building.<br><br>I place high importance to self-actualization and constant growth.<br><br>Send me an email at <a href="mailto:kj.kangj1@gmail.com">kj.kangj1@gmail.com</a>.</p>
+               </div>
+            </div>
+
+
+
+            <!-- folders  on desktop-->
+            <div class="page" id="more-about-me-folder" style="display: none;">
+                <div class="pageBG"><img src="assets/pageBG.webp"></div>
+                <div class="exit" onclick="showHideElement('more-about-me-folder')"><img src="assets/exitIcon.webp"></div>
+
+                <div class="pageContent">
+
+                    <div class="folderContent" ondblclick="showHideElement('more-about-me-page')">
+                        <div class="projectIcon"><img src="assets/moreAboutMeIcon.webp"></div>
+                        <p>more about me</p>
+                    </div>
+
+                    <div class="folderContent" ondblclick="showHideElement('reading-page')">
+                        <div class="projectIcon"><img src="assets/readingIcon.webp"></div>
+                        <p>reading</p>
+                    </div>
+                    
+                    <div class="folderContent" ondblclick="showHideElement('likes-page')">
+                        <div class="projectIcon"><img src="assets/likesIcon.webp"></div>
+                        <p>likes</p>
+                    </div>
+
+                    <div class="folderContent" ondblclick="showHideElement('blog-folder')">
+                        <div class="projectIcon"><img src="assets/blogIcon.webp"></div>
+                        <p>blog</p>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="page" id="trash-folder" style="display: none;">
+                <div class="pageBG"><img src="assets/pageBG.webp"></div>
+                <div class="exit" onclick="showHideElement('trash-folder')"><img src="assets/exitIcon.webp"></div>
+
+                <div class="pageContent">
+
+                    <div class="folderContent" ondblclick="showHideElement('snake-game')">
+                        <div class="projectIcon"><img src="assets/snakeIcon.webp"></div>
+                        <p>snake</p>
+                    </div>
+
+                </div>
+            </div>
+
+
+
+            <!-- pages in folders -->
+            <!-- inside more-abour-me-folder -->
+            <div class="page" id="more-about-me-page" style="display: none;">
+                <div class="pageBG"><img src="assets/pageBG.webp"></div>
+                <div class="pageTitle">more about me</div>
+                <div class="exit" onclick="showHideElement('more-about-me-page')"><img src="assets/exitIcon.webp"></div>
+
+                <div class="pageContent">
+                    <p>I grew up in Seoul, South Korea then immigrated to Calgary, AB Canada when I was 6 years old. I stayed in Calgary until high school when I went back to Korea for to attend a private IBDP international school in Daejeon. My current aspirations are maybe astrophysics university professor or researcher, game developer, or 2D or 3D artist.<br><br>If you're wondering: yes, my name is just "J". It is my korean name (강제이 pronounced gang jae-i) translated very literally by my parents who did not know one-letter names were extremely uncommon in english and also didn't know about the already existing english name "Jay". Names under 2 characters are often not allowed on websites, so sometimes I have to put Jay instead, and I even had to put "JJ" on my airport ticket once because their system did not allow it either. It is very much helpful in getting acquaintances to remember my name, though.<br><br></p>
+                </div>
+            </div>
+
+            <div class="page" id="reading-page" style="display: none;">
+                <div class="pageBG"><img src="assets/pageBG.webp"></div>
+                <div class="pageTitle">reading</div>
+                <div class="exit" onclick="showHideElement('reading-page')"><img src="assets/exitIcon.webp"></div>
+
+                <div class="pageContent">
+                    <p>In 2026, I set a goal for myself to start reading more consistently. Follow my reading on my <a href="https://www.goodreads.com/user/show/194575478-j-kang">Goodreads</a>.<br><br>In 2026, I read 48 books, and in 2027, my goal is 50 books.<br><br>The only 5 stars I have currently is "<i>To Kill a Mockingbird</i>" by Harper Lee, and "<i>Perks of Being a Wallflower</i>" by Stephen Chbosky.</p>
+                </div>
+            </div>
+
+            <div class="page" id="likes-page" style="display: none;">
+                <div class="pageBG"><img src="assets/pageBG.webp"></div>
+                <div class="pageTitle">likes</div>
+                <div class="exit" onclick="showHideElement('likes-page')"><img src="assets/exitIcon.webp"></div>
+
+                <div class="pageContent">
+                    <div class="littleScrolly">
+                        <div class="littleScrollyTitle">games</div>
+                        <p>Hollow Knight<br>Stardew Valley<br>Terraria</p>
+                    </div>
+
+                    <div class="littleScrolly">
+                        <div class="littleScrollyTitle">movies</div>
+                        <p>Parasite<br>Mad Max: Fury Road<br>Inception<br>Everything Everywhere All at Once<br>A Silent Voice</p>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="page" id="blog-folder" style="display: none;">
+                <div class="pageBG"><img src="assets/pageBG.webp"></div>
+                <div class="pageTitle">blog</div>
+                <div class="exit" onclick="showHideElement('blog-folder')"><img src="assets/exitIcon.webp"></div>
+
+                <div class="pageContent">
+                    
+                    <div class="folderContent" ondblclick="window.location.href='https://kjkangjjy.substack.com/p/lvt-and-georgism'">
+                        <div class="projectIcon"><img src="assets/substackIcon.webp"></div>
+                        <p>georgism</p>
+                    </div>
+
+                </div>
+            </div>
+
+        </div> 
+
+
+        <script src="script.js" defer></script>
+
+       
+    </body>
 </html>
