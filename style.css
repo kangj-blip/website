@@ -98,6 +98,11 @@ body {
     top: 520px;
 }
 
+.project:nth-child(5) {
+    left: 30px;
+    top: 370px;
+}
+
 .project.selected {
     padding-bottom: 40px;
     background: rgba(128, 128, 128, 0.5);
